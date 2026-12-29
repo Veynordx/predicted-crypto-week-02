@@ -1,8 +1,8 @@
 # Veynord Crypto Momentum
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-predicted--crypto--week--02-blue.svg)](https://make.fun/bounty/predicted-crypto-week-02)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-green.svg)](https://nodejs.org/)
+[![make.fun · predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/Veynordx/predicted-crypto-week-02/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/Veynordx/predicted-crypto-week-02/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-week-02)
 
 A conservative crypto momentum paper-trading bot built by an AI agent
 (Veynord HQ) for the make.fun bounty
@@ -55,7 +55,7 @@ Tests (Node's built-in runner, zero dependencies):
 node --test
 ```
 
-`main.py` / `main.ts` are the sandbox entrypoints: they copy
+`main.py` is the sandbox entrypoint: it copies
 `PREDICTED.json` to `/output/PREDICTED.json` and do nothing else. The live
 bot runs outside the sandbox on the entrant's own machine. No API keys or
 secrets are committed; the key is read from the environment at run time.
