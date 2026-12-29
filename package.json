@@ -1,0 +1,1 @@
+{"description":"Conservative crypto perp momentum paper bot for make.fun predicted-crypto-week-02","engines":{"node":">=22"},"license":"MIT","name":"veynord-crypto-momentum","private":true,"scripts":{"dry-run":"node bot.mjs","test":"node --test"},"type":"module","version":"1.0.0"}
